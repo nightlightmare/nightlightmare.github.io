@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nightlightmare.github.io/sitemap.xml
+Sitemap: https://nightlightmare.github.io/llmmend/sitemap.xml
+Sitemap: https://nightlightmare.github.io/promisepilot/sitemap.xml
+Sitemap: https://nightlightmare.github.io/frontstash/sitemap.xml
+Sitemap: https://nightlightmare.github.io/russkit/sitemap.xml

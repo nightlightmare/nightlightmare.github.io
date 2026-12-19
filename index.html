@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nightlightmare: small, zero-dependency libraries for TypeScript and Python</title>
+<meta name="description" content="Open-source libraries by nightlightmare: llmmend (fix LLM output), promisepilot (async control), frontstash (browser storage and exports), russkit (Russian dev toolkit).">
+<link rel="canonical" href="https://nightlightmare.github.io/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="google-site-verification" content="sbtAe_bwVeUWelO5XYp68BYWR1qRk0c_wUOKf7sNfMc">
+<meta name="yandex-verification" content="2820d7cc64b76d8a">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nightlightmare.github.io/">
+<meta property="og:title" content="nightlightmare: open-source libraries">
+<meta property="og:description" content="Small, zero-dependency libraries for TypeScript and Python.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --card:#f6f8fa; --border:#d1d9e0; --link:#0969da; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0d1117; --fg:#f0f6fc; --muted:#9198a1; --card:#151b23; --border:#3d444d; --link:#4493f8; }
+  }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:56px 24px 40px; }
+  h1 { font-size:32px; line-height:1.25; margin:0 0 8px; }
+  .lead { color:var(--muted); margin:0 0 40px; font-size:18px; }
+  ul { list-style:none; margin:0; padding:0; display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(380px,1fr)); }
+  @media (max-width:440px) { ul { grid-template-columns:1fr; } }
+  li { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; display:flex; flex-direction:column; }
+  h2 { font-size:20px; margin:0 0 6px; }
+  h2 a { color:var(--fg); text-decoration:none; }
+  h2 a:hover, h2 a:focus-visible { color:var(--link); text-decoration:underline; }
+  p { margin:0 0 14px; }
+  .tags { color:var(--muted); font-size:14px; margin-top:auto; }
+  .links { display:flex; gap:16px; font-size:14px; margin-top:10px; flex-wrap:wrap; }
+  a { color:var(--link); }
+  footer { color:var(--muted); font-size:14px; margin-top:48px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>nightlightmare</h1>
+  <p class="lead">Small, zero-dependency libraries for TypeScript and Python. MIT licensed.</p>
+  <ul>
+    <li>
+      <h2><a href="/llmmend/">llmmend</a></h2>
+      <p>Fix what your LLM returns: JSON extraction and repair, one streaming parser for every provider, token-aware chunking and history trimming.</p>
+      <div class="tags">TypeScript · Python</div>
+      <div class="links"><a href="/llmmend/">Site and playground</a><a href="https://github.com/nightlightmare/llmmend">GitHub</a><a href="https://www.npmjs.com/package/llmmend">npm</a><a href="https://pypi.org/project/llmmend/">PyPI</a></div>
+    </li>
+    <li>
+      <h2><a href="/promisepilot/">promisepilot</a></h2>
+      <p>Retry with backoff, rate limiter, concurrency queue, async debounce and throttle, timeouts, circuit breaker and a wrapped fetch. AbortSignal-first.</p>
+      <div class="tags">TypeScript</div>
+      <div class="links"><a href="/promisepilot/">Docs</a><a href="https://github.com/nightlightmare/promisepilot">GitHub</a><a href="https://www.npmjs.com/package/promisepilot">npm</a></div>
+    </li>
+    <li>
+      <h2><a href="/frontstash/">frontstash</a></h2>
+      <p>Store it, export it, download it: typed browser storage with TTL and migrations, CSV and XLSX that open correctly in Excel, one-line downloads.</p>
+      <div class="tags">TypeScript</div>
+      <div class="links"><a href="/frontstash/">Demos</a><a href="https://github.com/nightlightmare/frontstash">GitHub</a><a href="https://www.npmjs.com/package/frontstash">npm</a></div>
+    </li>
+    <li>
+      <h2><a href="/russkit/" hreflang="ru">russkit</a></h2>
+      <p>Russian dev toolkit: amounts in words, plural forms, INN/OGRN/SNILS/KPP/BIK and account checks, phones, name declension.</p>
+      <div class="tags">TypeScript · Python · по-русски</div>
+      <div class="links"><a href="/russkit/" hreflang="ru">Сайт</a><a href="https://github.com/nightlightmare/russkit">GitHub</a><a href="https://www.npmjs.com/package/russkit">npm</a><a href="https://pypi.org/project/russkit/">PyPI</a></div>
+    </li>
+  </ul>
+  <footer><a href="https://github.com/nightlightmare">github.com/nightlightmare</a></footer>
+</main>
+</body>
+</html>
